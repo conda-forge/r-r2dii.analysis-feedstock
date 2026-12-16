@@ -3,7 +3,7 @@
 
 package:
   name: r-r2dii.analysis
-  version: {{ version|replace("-", "_") }}
+  version: '{{ version|replace("-", "_") }}'
 
 source:
   url:
@@ -12,7 +12,7 @@ source:
   sha256: af64760c4730dbbf78cdd1e332cffdf6888d4c66b5e5136b019dc426386eacf6
 
 build:
-  number: 0
+  number: 1
   noarch: generic
   rpaths:
     - lib/R/lib/
